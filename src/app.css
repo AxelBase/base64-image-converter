@@ -1,0 +1,106 @@
+/* --- Variables --- */
+:root {
+  --pearl-copper: #763C28;
+  --pearl-copper-light: #96523d;
+  --primary-bg: #fdf8f6;
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(118, 60, 40, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(118, 60, 40, 0.1);
+  --text-main: #2c1a14;
+  --blob-1: #fcece8;
+  --blob-2: #f7e2db;
+}
+
+[data-bs-theme="dark"] {
+  --primary-bg: #1a0f0b;
+  --glass-bg: rgba(44, 26, 20, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  --text-main: #f3edea;
+  --blob-1: #2c1a14;
+  --blob-2: #3d241c;
+}
+
+/* --- Global Setup --- */
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--primary-bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  transition: background-color 0.5s ease;
+  overflow-x: hidden;
+}
+
+/* --- Animated Background Blobs --- */
+body::before, body::after {
+  content: '';
+  position: fixed;
+  width: 50vw;
+  height: 50vw;
+  border-radius: 50%;
+  z-index: -1;
+  filter: blur(100px);
+  opacity: 0.5;
+  animation: floatBlob 25s infinite alternate ease-in-out;
+}
+
+body::before { background: var(--blob-1); top: -10%; left: -10%; }
+body::after { background: var(--blob-2); bottom: -10%; right: -10%; animation-delay: -5s; }
+
+@keyframes floatBlob {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.1); }
+}
+
+/* --- Glassmorphism --- */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card {
+  border-radius: 24px;
+  padding: 2rem;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+}
+
+/* --- Buttons --- */
+.btn-pearl {
+  background-color: var(--pearl-copper);
+  color: white !important;
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-pearl:hover {
+  transform: scale(1.05) translateY(-2px);
+  background-color: var(--pearl-copper-light);
+  box-shadow: 0 10px 20px rgba(118, 60, 40, 0.2);
+}
+
+/* Textareas & Inputs */
+.form-control, .form-select {
+  border-radius: 15px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-main);
+}
+
+.form-control:focus {
+  background: var(--glass-bg);
+  border-color: var(--pearl-copper);
+  box-shadow: 0 0 0 0.25rem rgba(118, 60, 40, 0.15);
+}

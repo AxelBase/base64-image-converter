@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AxelBase | Base64 to Image Converter</title>
+    <link rel="icon" href="../../AxelLab-Logo.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="../../_app/immutable/entry/start.DbBQGgHA.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D4BfIERc.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/d7t2qnbU.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DpRrD2Qp.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.BWLr17mZ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BPeL6lla.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BPb8CLjL.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DEokoCei.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.iTQJBE91.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B_MbCpQU.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/IMVcjmvC.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BRUNTs_z.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CMYe4che.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/8.XYxZDaam.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DWLQF7w_.js" rel="modulepreload">
+		<!--1li990r--><meta name="description" content="Plain-language explanation of what happens when you convert an image to text or text back to image in the browser."/> <meta property="og:title" content="Encoding and Decoding Step by Step (What Happens Inside) | Base Encoding Converter Blog"/> <meta property="og:description" content="Plain-language explanation of what happens when you convert an image to text or text back to image in the browser."/> <meta property="og:url" content="../../blog/posts/post5"/> <meta property="og:type" content="article"/> <meta name="twitter:card" content="summary_large_image"/><!----><title>Encoding and Decoding Step by Step (What Happens Inside) | Base Encoding Converter Blog</title>
+		<link href="../../_app/immutable/assets/0.BLuocjDw.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/8.D_RSHJPB.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  </head>
+  <body data-bs-theme="light">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><header class="fixed-top p-3 w-100" style="z-index: 1050;"><nav class="container glass rounded-pill px-4 py-2 d-flex justify-content-between align-items-center shadow-sm" style="max-width: 1200px;"><div class="d-flex align-items-center gap-2"><a href="../../" class="d-flex align-items-center gap-2 text-decoration-none logo-group svelte-12qhfyh"><img src="../../AxelLab-Logo.ico" alt="Logo" class="nav-logo svelte-12qhfyh" style="height: 32px;"/> <span class="fw-bold fs-5 brand-text svelte-12qhfyh">AxelBase</span></a> <div class="position-relative ms-3"><button class="bmac-button d-flex align-items-center gap-2 text-dark border-0 px-3 py-1 rounded-pill shadow-sm svelte-12qhfyh" aria-label="Support options"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="d-none d-sm-inline fw-semibold">Buy me a Coffee</span> <span class="d-sm-none fw-semibold">Coffee</span></button> <!--[-1--><!--]--></div></div> <div class="d-flex align-items-center gap-3"><ul class="nav d-none d-lg-flex gap-2"><li><a class="nav-link-custom svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#how-to-use">How to use</a></li> <li><a class="nav-link-custom svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="btn-pearl btn-sm py-1 px-3 ms-2" href="../../blog">Blog</a></li></ul> <button class="theme-toggle ms-2 svelte-12qhfyh" aria-label="Toggle Theme"><!--[0--><i class="bi bi-moon-stars-fill"></i><!--]--></button></div></nav></header> <main class="pt-5 mt-5"><!--[--><!--[--><div class="container fade-in post-layout svelte-1li990r"><div class="breadcrumbs svelte-1li990r"><a href="../../blog" class="svelte-1li990r">Blog</a> <span class="svelte-1li990r">/</span> <p class="svelte-1li990r">Encoding and Decoding Step by Step (What Happens Inside)</p></div> <article class="prose svelte-1li990r"><h1 class="svelte-1li990r">Encoding and Decoding Step by Step (What Happens Inside)</h1> <p class="post-meta svelte-1li990r">Published: March 18, 2026</p> <p class="svelte-1li990r">Although the converter presents a simple interface with just a few buttons, quite a bit happens behind the scenes when you transform an image into text or the reverse. This article explains the process in everyday language without technical jargon so you can better understand why operations take time on large files and why certain safeguards exist.</p> <h2 class="svelte-1li990r">Image to Text (Encoding) Flow</h2> <p class="svelte-1li990r">First the browser reads your selected image file from disk into memory as raw binary data. This binary blob is not yet usable for text conversion so it gets broken into smaller manageable pieces, typically one megabyte each. The tool processes one piece at a time to prevent overwhelming the browser.</p> <p class="svelte-1li990r">For each piece the binary bytes are grouped according to the chosen encoding rules. In Base64 three bytes become four text characters. In Base32 five bytes turn into eight characters. Hex turns every single byte into two hex digits. Ascii85 groups four bytes into five special characters. Any leftover bytes at the end receive special padding treatment so the final string remains valid.</p> <p class="svelte-1li990r">All these small text chunks are then joined together into one very long string. During this process a progress bar updates so you know the operation is active rather than stuck. Once complete the full string appears in the textarea ready for copying.</p> <h2 class="svelte-1li990r">Text to Image (Decoding) Flow</h2> <p class="svelte-1li990r">When you paste or type a long encoded string and click convert, the tool first checks that the length is within reasonable bounds. It then parses the string according to the selected encoding rules, reversing the grouping process. Base64 reads four characters to rebuild three bytes, Base32 reads eight to rebuild five, and so on.</p> <p class="svelte-1li990r">Again everything happens in smaller chunks to keep memory usage low. As bytes are reconstructed they are collected into a single binary buffer. When finished this buffer becomes a downloadable file through a special browser feature called a Blob. The converter creates a temporary link to this Blob so you can save it as a normal image file with the correct format.</p> <h2 class="svelte-1li990r">Why Progress Can Pause Briefly</h2> <p class="svelte-1li990r">Some steps such as joining millions of small strings or creating the final downloadable file require the browser to perform heavy lifting all at once. These moments may cause the progress bar to stall briefly even though work continues. The tool avoids freezing the entire page by handling most operations asynchronously.</p> <h2 class="svelte-1li990r">Safety Checks Along the Way</h2> <p class="svelte-1li990r">Before starting the tool verifies the file is actually an image and not too enormous. During decoding it watches for invalid characters or incorrect padding that would produce garbage output. Any problem triggers a clear error message instead of silently producing a broken file.</p> <p class="svelte-1li990r">By handling everything in controlled steps rather than one giant operation the converter remains usable even with files that push the limits of what browsers can comfortably manage.</p> <p class="italic-note svelte-1li990r">The following post covers the most frequent errors users encounter and quick fixes.</p></article></div><!--]--><!--]--></main> <footer class="footer-bubbly svelte-12qhfyh"><div class="container"><div class="footer-glass glass d-flex flex-column flex-sm-row justify-content-between align-items-center svelte-12qhfyh"><span class="copyright svelte-12qhfyh">© 2026 <strong class="brand-accent svelte-12qhfyh">AxelBase</strong> <span class="d-none d-md-inline">| Base64 to Image Converter</span></span> <div class="footer-links d-flex gap-4"><a href="../../privacy" class="footer-link svelte-12qhfyh">Privacy</a> <a href="../../terms" class="footer-link svelte-12qhfyh">Terms</a></div></div></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_cho3qy = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/base64-image-converter"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.DbBQGgHA.js"),
+						import("../../_app/immutable/entry/app.BWLr17mZ.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
