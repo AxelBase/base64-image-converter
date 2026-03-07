@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://timestamp-normalizer.vercel.app/sitemap.xml
+Sitemap: https://base64-image-converter.vercel.app/sitemap.xml
